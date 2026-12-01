@@ -61,6 +61,8 @@ st.sidebar.markdown("**Data downloads**")
 st.sidebar.download_button("Selected monthly data · CSV",d.drop(columns=["carry_index_gbp","carry_index_chf"]).to_csv(),"selected_months.csv","text/csv")
 if (DATA/"dataset.xlsx").exists():
     st.sidebar.download_button("Full dataset · Excel",(DATA/"dataset.xlsx").read_bytes(),"GBPCHF.xlsx")
+else:
+    st.sidebar.link_button("Full dataset · Excel", "https://sterling-franc-finance-lab.persistentnashi4.chatgpt.site/dataset.xlsx")
 st.sidebar.download_button("Source mapping · CSV",(DATA/"sources.csv").read_bytes(),"sources.csv")
 st.caption("INTERNATIONAL FINANCE   /   STERLING & SWISS FRANC")
 st.title("GBP/CHF research dashboard")
