@@ -1,7 +1,7 @@
-ID,Measure,Frequency,Source
-DEXSZUS,CHF per USD,Daily,https://fred.stlouisfed.org/series/DEXSZUS
-DEXUSUK,USD per GBP,Daily,https://fred.stlouisfed.org/series/DEXUSUK
-GBRCPIALLMINMEI,UK CPI 2015=100,Monthly,https://fred.stlouisfed.org/series/GBRCPIALLMINMEI
-CHECPIALLMINMEI,Swiss CPI 2015=100,Monthly,https://fred.stlouisfed.org/series/CHECPIALLMINMEI
-IR3TIB01GBM156N,UK three-month interbank percent,Monthly,https://fred.stlouisfed.org/series/IR3TIB01GBM156N
-IR3TIB01CHM156N,Swiss three-month interbank percent,Monthly,https://fred.stlouisfed.org/series/IR3TIB01CHM156N
+ID,Measure,Frequency,Provider,First raw date,Last raw date,Retrieved,Source
+DEXSZUS,CHF per USD,Daily,"Federal Reserve Board, H.10",1971-01-04,2026-11-20,2026-11-30,https://fred.stlouisfed.org/series/DEXSZUS
+DEXUSUK,USD per GBP,Daily,"Federal Reserve Board, H.10",1971-01-04,2026-11-20,2026-11-30,https://fred.stlouisfed.org/series/DEXUSUK
+GBRCPIALLMINMEI,"UK all-items CPI, 2015=100",Monthly,"OECD, Main Economic Indicators",1955-01-01,2025-03-01,2026-11-30,https://fred.stlouisfed.org/series/GBRCPIALLMINMEI
+CHECPIALLMINMEI,"Swiss all-items CPI, 2015=100",Monthly,"OECD, Main Economic Indicators",1955-01-01,2025-04-01,2026-11-30,https://fred.stlouisfed.org/series/CHECPIALLMINMEI
+IR3TIB01GBM156N,"UK 3-month interbank, % p.a.",Monthly,"OECD, Main Economic Indicators",1957-01-01,2026-01-01,2026-11-30,https://fred.stlouisfed.org/series/IR3TIB01GBM156N
+IR3TIB01CHM156N,"Swiss 3-month interbank, % p.a.",Monthly,"OECD, Main Economic Indicators",1999-07-01,2026-10-01,2026-11-30,https://fred.stlouisfed.org/series/IR3TIB01CHM156N
